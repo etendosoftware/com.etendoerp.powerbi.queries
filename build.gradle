@@ -7,7 +7,7 @@
 */
 
 group          = "com.etendoerp"
-version        = "3.0.0"
+version        = "3.2.0"
 description    = "Base Queries for EtendoBI"
 ext.artifact   = "powerbi.queries"
 ext.repository = "https://repo.futit.cloud/repository/maven-snapshots"
