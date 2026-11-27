@@ -7,7 +7,7 @@
 */
 
 group          = "com.etendoerp"
-version        = "3.2.0"
+version        = "27.1.0"
 description    = "Base Queries for EtendoBI"
 ext.artifact   = "powerbi.queries"
 ext.repository = "https://repo.futit.cloud/repository/maven-snapshots"
@@ -44,7 +44,7 @@ repositories {
 * Ex: implementation "com.sun.mail:javax.mail:1.6.2"
 */
 dependencies {
-    implementation('com.etendoerp:integration.powerbi:3.0.0-SNAPSHOT')
+    implementation('com.etendoerp:integration.powerbi:[27.1.0,27.2.0)')
 
     implementation('com.etendoerp.platform:etendo-core:[27.1.0,27.2.0)')
 }
